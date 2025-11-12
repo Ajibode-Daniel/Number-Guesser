@@ -2,11 +2,7 @@ use rand::Rng;
 use std::io;
 
 /// Number Guessing Game
-///
-/// - Random number between 1 and 100
-/// - Prompts user until they guess correctly
-/// - Shows whether guess is "Too small" / "Too big"
-/// - Counts attempts and offers to play again
+
 fn main() {
     println!("Welcome to the Number Guessing Game (Rust)!");
     println!("I have chosen a number between 1 and 100. Can you guess it?\n");
@@ -38,8 +34,6 @@ fn main() {
 fn run_game() {
     // Generate secret number in range 1..=100
     let secret = rand::rng().random_range(1..=100);
-    // For debug during development you can uncomment this:
-    // eprintln!("(debug) secret = {}", secret);
 
     let mut attempts: u32 = 0;
 
